@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Oddity Market — коллекция</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/collection.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar" id="header"></header>
+    <main class="container panel">
+      <div class="page-heading">
+        <p class="eyebrow">Saved drops</p>
+        <h1>Твоя коллекция странного интернета</h1>
+      </div>
+      <div class="collection-tools">
+        <label class="field">
+          <span>Поиск</span>
+          <input id="collectionSearch" type="search" placeholder="название, источник, тип..." />
+        </label>
+        <label class="field">
+          <span>Тип</span>
+          <select id="typeFilter">
+            <option value="all">Все типы</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Сортировка</span>
+          <select id="sortMode">
+            <option value="newest">Новые сверху</option>
+            <option value="price">Сначала дорогие</option>
+            <option value="rarity">По редкости</option>
+          </select>
+        </label>
+      </div>
+      <div id="cartItems" class="collection-grid"></div>
+      <h2 id="total"></h2>
+      <button id="clearBtn" class="btn danger">Очистить коллекцию</button>
+      <a href="index.html" class="btn">Назад на рынок</a>
+    </main>
+  </div>
+  <script type="module" src="js/cart.js"></script>
+</body>
+</html>

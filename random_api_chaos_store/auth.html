@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Oddity Market — вход</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/auth.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar" id="header"></header>
+    <main class="auth-container panel">
+      <div class="tabs">
+        <button id="loginTab" class="active">Вход</button>
+        <button id="registerTab">Регистрация</button>
+      </div>
+
+      <form id="loginForm" class="auth-form">
+        <h1>Вход</h1>
+        <input id="loginEmail" type="email" placeholder="email" />
+        <input id="loginPassword" type="password" placeholder="пароль" />
+        <button class="btn">Войти</button>
+      </form>
+
+      <form id="registerForm" class="auth-form hidden">
+        <h1>Регистрация</h1>
+        <input id="registerName" type="text" placeholder="имя" />
+        <input id="registerEmail" type="email" placeholder="email" />
+        <input id="registerPassword" type="password" placeholder="пароль минимум 6 символов" />
+        <button class="btn">Создать аккаунт</button>
+      </form>
+    </main>
+  </div>
+  <script type="module" src="js/auth.js"></script>
+</body>
+</html>

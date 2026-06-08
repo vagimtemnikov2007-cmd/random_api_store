@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Oddity Market - confirm box</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/opening.css" />
+</head>
+<body>
+  <div class="page-shell opening-shell compact-opening-shell">
+    <header class="topbar store-header" id="header"></header>
+
+    <main class="opening-screen confirm-opening-screen">
+      <section class="opening-layout">
+        <aside class="panel box-info-panel">
+          <p class="eyebrow">Confirm purchase</p>
+          <h1 id="openingTitle">Box order</h1>
+          <p id="openingSubtitle">Проверь бокс и подтверди покупку. Анимация открытия начнется только после подтверждения.</p>
+
+          <div class="box-info-list">
+            <div><span>Box</span><b id="boxInfoName">-</b></div>
+            <div><span>Price</span><b id="boxInfoPrice">-</b></div>
+            <div><span>Type</span><b id="boxInfoType">Random</b></div>
+          </div>
+
+          <div id="loadingStatus" class="loading-status compact-status">waiting for confirmation</div>
+
+          <div class="opening-actions compact-actions">
+            <button id="confirmOpenBtn" class="btn big-buy" type="button">CONFIRM & OPEN</button>
+            <a href="index.html" class="btn secondary">BACK TO STORE</a>
+            <a href="cart.html" class="btn secondary">COLLECTION</a>
+          </div>
+        </aside>
+
+        <section class="panel crate-panel">
+          <div class="opening-help compact-steps">
+            <span class="step active" id="stepConfirm">1. CONFIRM</span>
+            <span class="step" id="stepOpen">2. OPEN</span>
+            <span class="step" id="stepReveal">3. REVEAL</span>
+          </div>
+
+          <div id="crateBox" class="crate-box" aria-label="Mystery box">
+            <div class="crate-lid"></div>
+            <div class="crate-body">
+              <span id="crateIcon">📦</span>
+            </div>
+            <div class="crate-glow"></div>
+          </div>
+
+          <div id="slotMachine" class="slot-machine compact-slot hidden">
+            <div class="slot-reel" id="reel1">BOX</div>
+            <div class="slot-reel" id="reel2">API</div>
+            <div class="slot-reel" id="reel3">???</div>
+          </div>
+
+          <div id="revealResult" class="reveal-result hidden"></div>
+        </section>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="js/opening.js"></script>
+</body>
+</html>
